@@ -1,0 +1,15 @@
+[20:24:08.148 44072] ---- 2026-12-03 20:24:08, shim 1.1 ----
+[20:24:08.154 44072] real library C:\Windows\system32\nvEncodeAPI64.dll, driver API up to 13.1, function table 13.1: 0 SUCCESS; nvEncGetEncodePresetConfigEx available
+[20:24:08.155 44072] config: reading <package>\examples\h265-quantizer-10.ini
+[20:24:08.156 44072] config: HEVC always encoded with quantizer I 10, P 10, B 10
+[20:24:08.157 44072] create instance: client function table 0x70020008 (API 8.0)
+[20:24:08.164 44072] open session: client API 8.0, CUDA device: 0 SUCCESS
+[20:24:08.166 44072] HEVC preset requested as hq, asked from the driver as P7 with high quality tuning: 0 SUCCESS
+[20:24:08.166 44072] initialize HEVC encoder
+[20:24:08.166 44072]     7680x3840 (maximum 0x0), 30000/1001 fps, preset none (already taken from the preset query), profile main, gop 59, frameIntervalP 1
+[20:24:08.168 44072]     rate control 0x0: 0 bit/s average, 0 bit/s maximum, vbv 0, qp I 10 P 10 B 10, target quality 0, spatial AQ 0, temporal AQ 0, lookahead 0 (depth 0)
+[20:24:08.168 44072]     HEVC level 0, tier 0, 8-bit samples, idr period 59, reference frames 0, chroma format 1
+[20:24:08.168 44072]     replaced by the configuration file: constant QP, I 10 P 10 B 10
+[20:24:08.211 44072]     -> 0 SUCCESS
+[20:24:25.948 44072] HEVC encoder closed (preset P7): 33 pictures accepted, 31 delivered, 0 held back, 0 failed; 107949374 bytes; IDR 1, I 0, P 30, B 0; average frame QP 10.00 (lowest 10, highest 10)
+[20:24:25.981 44072] destroy encoder: 0 SUCCESS

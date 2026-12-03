@@ -1,0 +1,12 @@
+# Local test output and build intermediates
+*.mp4
+*.console.txt
+*.console.txt.err.txt
+*.log
+!docs/test-logs/*.shim.log
+*.job.xml
+*.verify-*.txt
+*.o
+*.obj
+*.pdb
+__pycache__/

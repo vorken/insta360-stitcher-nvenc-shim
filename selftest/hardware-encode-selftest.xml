@@ -1,0 +1,42 @@
+<stitchParam>
+  <input type="video" lensCount="6" fileCount="1" generation="titan" fwVersion="">
+    <stitching enable="both"/>
+    <videoGroup type="h264" ptsOffset="0" enable="1">
+      <trim start="0" end="1"/>
+      <file src="{SAMPLE}"/>
+      <file src="{SAMPLE}"/>
+      <file src="{SAMPLE}"/>
+      <file src="{SAMPLE}"/>
+      <file src="{SAMPLE}"/>
+      <file src="{SAMPLE}"/>
+      <file src="{SAMPLE}"/>
+      <file src="{SAMPLE}"/>
+    </videoGroup>
+  </input>
+  <blend blendAlgorithm="2" mode="stereo_top_left" samplingLevel="fast" useTopFixer="1" opticalBlendAngle="20" templateBlendAngle="0.5" enableColorAdjustment="true" useOriginalOffset="true" enablePureShot="false" enableDefectPixelCorrection="false">
+    <capture time="0" index="0"/>
+    <offset sourceCropType="0">
+      <pano>6_1945.287_2026.442_1508.679_0.000_0.000_180.000_4000_3000_12_1958.705_2037.431_1480.814_-61.303_-0.982_179.612_4000_3000_12_1957.628_2035.913_1468.872_-122.335_0.027_180.055_4000_3000_12_1940.321_1959.847_1450.774_-182.565_3.779_180.278_4000_3000_12_1937.839_1994.993_1459.412_-242.464_1.951_179.899_4000_3000_12_1932.703_1996.826_1493.267_-301.569_0.476_181.492_4000_3000_12_6</pano>
+      <stereoLeft>6_1952.494_2047.520_1496.939_-0.763_-0.905_179.971_4000_3000_12_1950.864_2037.495_1460.882_-62.469_-0.660_179.893_4000_3000_12_1938.017_2035.876_1472.496_-122.833_-0.401_179.727_4000_3000_12_1923.727_2010.588_1484.316_177.816_0.899_-179.559_4000_3000_12_1928.895_2027.081_1486.059_117.818_1.088_178.897_4000_3000_12_1941.905_1990.572_1523.384_59.287_0.851_-178.455_4000_3000_12_175589896</stereoLeft>
+      <stereoRight>6_1940.463_2037.953_1498.471_-0.855_-0.686_179.965_4000_3000_12_1950.241_2035.481_1477.406_-62.026_-0.809_179.690_4000_3000_12_1951.620_2034.443_1483.635_-122.170_-0.214_179.750_4000_3000_12_1937.538_2012.739_1447.279_175.899_1.112_-179.329_4000_3000_12_1934.360_2016.827_1460.996_117.737_1.449_179.344_4000_3000_12_1929.956_2014.805_1485.145_57.842_-0.509_-178.545_4000_3000_12_175589896</stereoRight>
+    </offset>
+    <lensSelection/>
+  </blend>
+  <preference auto="true">
+    <encode useHardware="1" threads="4" preset="superfast" profile="baseline"/>
+    <decode useHardware="1" count="8" threads="4"/>
+    <blender type="auto" hdrPreferSaturation="false"/>
+  </preference>
+  <gyro version="0" storage_type="file" type="pro" enableFlowstate="false" flowstate_mode="1" sweepTime="-1" delayTime="-1" enable="0" filter="ekf">
+    <timeOffset>0</timeOffset>
+    <files/>
+    <calibration gravity_x="0" gravity_y="0" gravity_z="1"/>
+    <angle diff_pan="0" diff_tilt="0" diff_roll="0" diff_quatz="0" diff_quaty="0" diff_quatx="0" diff_quatw="1" distance="603.3333333333334"/>
+  </gyro>
+  <color brightness="0" contrast="0" highlight="0" shadow="0" saturation="0" tempture="0" tint="0" sharpness="0"/>
+  <depthMap enable="0" path="" inverse="1"/>
+  <output width="3840" height="1920" dst="selftest-output.mp4" type="video">
+    <video fps="30" codec="h264" bitrate="31457280" useInterpolation="0"/>
+    <audio type="normal" device="null"/>
+  </output>
+</stitchParam>

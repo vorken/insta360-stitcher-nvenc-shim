@@ -1,0 +1,33 @@
+How nvEncodeAPI64.dll in the folder above was built
+====================================================
+
+Compiler
+  clang 23.1.4 from llvm-mingw-20261020-ucrt-x86_64 (target x86_64-w64-windows-gnu)
+
+Inputs (all in this folder)
+  nvenc-shim.c     the shim source
+  nvenc-shim.def   the two exported names
+  nvEncodeAPI.h    NVIDIA Video Codec SDK 8.0 header (NVIDIA's own MIT-style
+                   notice is at its top). It is the copy FFmpeg 3.4 shipped as
+                   compat/nvenc/nvEncodeAPI.h, tag n3.4 of github.com/FFmpeg/FFmpeg.
+                   sha256 9d50e6cae25d4d3c0414c3d428051d55abeee1e897c5c2630ea8ed4ccec3ec10
+
+Command (run inside this folder)
+  clang -O2 -std=gnu11 -Wall -Wextra -Werror -shared -isystem . ^
+        -Wl,--no-insert-timestamp -o nvEncodeAPI64.dll nvenc-shim.c nvenc-shim.def
+
+Result (DLL internal build 1.1; public release v1.0)
+  70,144 bytes, sha256 9970ceb14b6974a16f6baf8ada017ad7ab043e32ef4d325e7cc8de1dcb8db891
+  Two builds from the same source, from two copies in different folders, are
+  byte-identical.
+  Exports:  NvEncodeAPICreateInstance, NvEncodeAPIGetMaxSupportedVersion
+  Imports:  KERNEL32.dll and the Universal C Runtime API sets only
+  The real driver library is loaded at run time from the Windows system
+  directory; nothing of NVIDIA's is contained in the shim.
+
+Checks made on the build
+  -Wall -Wextra -Werror: no warnings
+  Static assertions on the function table layout (size 2552, preset entry at
+  0x58, reserved2 at 0x130) fail the build if the header changes.
+  The output file's name is part of the image: building to another name
+  gives a different file.

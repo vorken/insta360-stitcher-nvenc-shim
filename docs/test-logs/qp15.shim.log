@@ -1,0 +1,15 @@
+[20:52:17.288 28520] ---- 2026-12-03 20:52:17, shim 1.1 ----
+[20:52:17.303 28520] real library C:\Windows\system32\nvEncodeAPI64.dll, driver API up to 13.1, function table 13.1: 0 SUCCESS; nvEncGetEncodePresetConfigEx available
+[20:52:17.305 28520] config: reading C:\Program Files (x86)\Insta360Stitcher\tools\ProStitcher\nvenc-shim.ini
+[20:52:17.306 28520] config: HEVC always encoded with quantizer I 15, P 15, B 15
+[20:52:17.309 28520] create instance: client function table 0x70020008 (API 8.0)
+[20:52:17.321 28520] open session: client API 8.0, CUDA device: 0 SUCCESS
+[20:52:17.323 28520] HEVC preset requested as hq, asked from the driver as P7 with high quality tuning: 0 SUCCESS
+[20:52:17.325 28520] initialize HEVC encoder
+[20:52:17.326 28520]     7680x3840 (maximum 0x0), 30000/1001 fps, preset none (already taken from the preset query), profile main, gop 59, frameIntervalP 1
+[20:52:17.328 28520]     rate control 0x0: 0 bit/s average, 0 bit/s maximum, vbv 0, qp I 15 P 15 B 15, target quality 0, spatial AQ 0, temporal AQ 0, lookahead 0 (depth 0)
+[20:52:17.330 28520]     HEVC level 0, tier 0, 8-bit samples, idr period 59, reference frames 0, chroma format 1
+[20:52:17.331 28520]     replaced by the configuration file: constant QP, I 15 P 15 B 15
+[20:52:17.377 28520]     -> 0 SUCCESS
+[20:52:43.872 28520] HEVC encoder closed (preset P7): 33 pictures accepted, 31 delivered, 0 held back, 0 failed; 63845461 bytes; IDR 1, I 0, P 30, B 0; average frame QP 15.00 (lowest 15, highest 15)
+[20:52:43.934 28520] destroy encoder: 0 SUCCESS

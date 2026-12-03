@@ -1,0 +1,14 @@
+[20:23:27.570 32896] ---- 2026-12-03 20:23:27, shim 1.1 ----
+[20:23:27.576 32896] real library C:\Windows\system32\nvEncodeAPI64.dll, driver API up to 13.1, function table 13.1: 0 SUCCESS; nvEncGetEncodePresetConfigEx available
+[20:23:27.579 32896] config: reading C:\Program Files (x86)\Insta360Stitcher\tools\ProStitcher\nvenc-shim.ini
+[20:23:27.580 32896] create instance: client function table 0x70020008 (API 8.0)
+[20:23:27.592 32896] open session: client API 8.0, CUDA device: 0 SUCCESS
+[20:23:27.594 32896] H.264 preset requested as hq, asked from the driver as P7 with high quality tuning: 0 SUCCESS
+[20:23:27.598 32896]     lookahead removed: the preset would hold 28 pictures back, more than this engine's encoder can keep
+[20:23:27.601 32896] initialize H.264 encoder
+[20:23:27.604 32896]     3840x1920 (maximum 0x0), 30000/1001 fps, preset none (already taken from the preset query), profile baseline, gop 59, frameIntervalP 1
+[20:23:27.606 32896]     rate control 0x1: 31457280 bit/s average, 0 bit/s maximum, vbv 62914560, qp I 25 P 28 B 31, target quality 0, spatial AQ 0, temporal AQ 0, lookahead 0 (depth 0)
+[20:23:27.608 32896]     H.264 level 0, idr period 59, reference frames 0, chroma format 1, slice mode 3, motion precision 3
+[20:23:27.664 32896]     -> 0 SUCCESS
+[20:23:42.205 32896] H.264 encoder closed (preset P7): 33 pictures accepted, 31 delivered, 0 held back, 0 failed; 5086269 bytes; IDR 1, I 0, P 30, B 0; average frame QP 25.87 (lowest 18, highest 27)
+[20:23:42.273 32896] destroy encoder: 0 SUCCESS

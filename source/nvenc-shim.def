@@ -1,0 +1,5 @@
+; Export names of the real NVIDIA encoder library that this stand-in provides.
+LIBRARY nvEncodeAPI64
+EXPORTS
+    NvEncodeAPICreateInstance
+    NvEncodeAPIGetMaxSupportedVersion
